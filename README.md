@@ -1,4 +1,4 @@
-# trtt-local-ai-model-runner
+# TRTT Local AI Model Runner
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
